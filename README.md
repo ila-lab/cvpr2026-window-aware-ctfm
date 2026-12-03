@@ -10,6 +10,8 @@ This repository provides the implementation of our solution for the **CVPR 2026 
 
 The goal is to train a CT foundation model from scratch using only **10% of the pretraining data**, and then use the pretrained encoder to extract CT feature embeddings for downstream linear probing.
 
+🐳 Our pre-trained model ➡️ [`Docker image`](https://hub.docker.com/r/yingjialin/ilalab-coreset-lp)
+
 ---
 
 ## 1. Method Overview
